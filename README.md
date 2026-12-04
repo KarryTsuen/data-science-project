@@ -43,7 +43,7 @@ public discussion says, and states that limit with every figure.
 
 - **[Codebook](<【4】Codebook - Research explanation documentation/【4】Codebook.md>)** — what every field means and how it was coded.
 - **[Installation and test run](<【1】README - Submission overview & installation guide/README.md>)** — how to reproduce the figures.
-- **[Visualization notebook](<【3】ipynb documents - for data screening, modelling and visualization/【3D】Data visualization, description and assessment.ipynb>)** — the one notebook that runs end to end.
+- **[Visualization notebook](<【3】ipynb documents - for data screening, modelling and visualization/【3D】Visualization, description and assessment.ipynb>)** — the one notebook that runs end to end.
 
 ---
 
