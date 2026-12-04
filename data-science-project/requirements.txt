@@ -1,8 +1,0 @@
-# Python 3.11 or later
-# pip install -r requirements.txt
-
-openpyxl>=3.1        # read and write the .xlsx workbook
-pillow>=10.0         # Sankey diagram, pie charts, word clouds
-numpy>=1.24          # matrices for the district heatmaps
-matplotlib>=3.7      # heatmaps and colour legends
-jupyterlab>=4.0      # run the notebook
